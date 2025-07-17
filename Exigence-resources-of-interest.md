@@ -1,0 +1,3 @@
+- GreenICT digest collected by Exigence project: https://projectexigence.eu/green-ict-digest/
+- Exigence project publications and deliverables: https://projectexigence.eu/resources/#publications
+- one6G sustainability work item with active contribution from Exigence partners: https://one6g.org/download/5013/?tmstv=1725618530 , Section 10.
